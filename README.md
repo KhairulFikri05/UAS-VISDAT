@@ -6,7 +6,7 @@
 4. T. Jumanatul Ali
 
 
-Deskripsi Proyek :
+# Deskripsi Proyek :
 
 Perkembangan teknologi Artificial Intelligence (AI), khususnya Large Language Models (LLMs) seperti ChatGPT, Claude, dan GitHub Copilot, telah membawa perubahan besar dalam dunia pendidikan. Mahasiswa saat ini tidak hanya menggunakan AI sebagai sumber informasi, tetapi juga sebagai alat bantu untuk memahami materi perkuliahan, mengerjakan tugas, mencari referensi, membuat kode program, hingga meningkatkan produktivitas belajar. Kehadiran AI memberikan kemudahan dalam memperoleh informasi secara cepat dan efisien sehingga semakin banyak mahasiswa yang mengintegrasikan teknologi ini ke dalam aktivitas akademik sehari-hari.
 Proyek ini merupakan implementasi analisis dan visualisasi data untuk memahami dampak penggunaan Artificial Intelligence (AI) terhadap kehidupan mahasiswa. Dengan memanfaatkan dataset "AI Impact on Student Life 2026", proyek ini berfokus pada eksplorasi berbagai aspek penggunaan AI dalam aktivitas akademik, seperti pengaruhnya terhadap performa belajar, efisiensi waktu, pola penggunaan teknologi, kesadaran etika, dan kesiapan karier mahasiswa.
@@ -20,7 +20,7 @@ Meskipun memberikan banyak manfaat, penggunaan AI juga menimbulkan berbagai pert
 Proyek ini bertujuan untuk melakukan analisis terhadap dataset "AI Impact on Student Life 2026" yang diperoleh dari Kaggle. Dataset ini menggambarkan berbagai aspek penggunaan AI oleh mahasiswa, mulai dari jenis tools AI yang digunakan, durasi penggunaan harian, perubahan nilai akademik sebelum dan sesudah menggunakan AI, hingga tingkat kepedulian terhadap etika penggunaan AI. Selain itu, dataset juga menyediakan informasi mengenai kesiapan mahasiswa dalam menghadapi dunia kerja yang semakin dipengaruhi oleh perkembangan teknologi AI.
 
 
- Tujuan Analisis :
+#Tujuan Analisis :
 
 Analisis pada proyek ini dilakukan untuk mencapai beberapa tujuan berikut:
 
