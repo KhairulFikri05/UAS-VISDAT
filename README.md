@@ -20,7 +20,7 @@ Meskipun memberikan banyak manfaat, penggunaan AI juga menimbulkan berbagai pert
 Proyek ini bertujuan untuk melakukan analisis terhadap dataset "AI Impact on Student Life 2026" yang diperoleh dari Kaggle. Dataset ini menggambarkan berbagai aspek penggunaan AI oleh mahasiswa, mulai dari jenis tools AI yang digunakan, durasi penggunaan harian, perubahan nilai akademik sebelum dan sesudah menggunakan AI, hingga tingkat kepedulian terhadap etika penggunaan AI. Selain itu, dataset juga menyediakan informasi mengenai kesiapan mahasiswa dalam menghadapi dunia kerja yang semakin dipengaruhi oleh perkembangan teknologi AI.
 
 
-#Tujuan Analisis :
+# Tujuan Analisis :
 
 Analisis pada proyek ini dilakukan untuk mencapai beberapa tujuan berikut:
 
